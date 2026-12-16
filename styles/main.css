@@ -1269,6 +1269,29 @@ li:has(> a):active {
     order: 1;
   }
 }
+.footer-container .footer-credits {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-black-50);
+  color: var(--color-white-90);
+  font-size: 0.8125rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.footer-container .footer-credits p {
+  margin: 0;
+}
+.footer-container .footer-credits a {
+  text-underline-offset: 0.1875rem;
+}
+.footer-container .footer-credits a:hover {
+  color: var(--color-white-100);
+}
+.footer-container .footer-credits a:focus-visible {
+  outline-color: var(--color-white-100);
+}
 
 .feedback-container {
   width: 100%;
